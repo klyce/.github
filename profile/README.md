@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
   <img src="https://klyce.github.io/favicon.svg" width="100px" alt="Klyce AI">
   <h1>Klyce AI</h1>
   <p>Small, efficient language models.</p>
