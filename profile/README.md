@@ -12,7 +12,7 @@
 |:---|---:|:---|:---|:---|
 | **Klyce** | 300M | LlamaForCausalLM | Q8, Q4_K_M | [Instruct](https://huggingface.co/klyce-ai/Klyce-300M-Instruct) · [Base](https://huggingface.co/klyce-ai/Klyce-300M-Base) |
 | **Quill** | 500M | LlamaForCausalLM | Q8, Q4_K_M | [Instruct](https://huggingface.co/klyce-ai/Quill-500M-Instruct) · [Base](https://huggingface.co/klyce-ai/Quill-500M-Base) |
-| **Clyx** | A100M | Mixture of Experts (MoE) | - | - |
+| **Clyx** | A100M | Mixture of Experts (MoE) | - | [Instruct](https://huggingface.co/klyce-ai/Clyx-A100M-Instruct) · [Base](https://huggingface.co/klyce-ai/Clyx-A100M-Base) |
 
 ---
 
